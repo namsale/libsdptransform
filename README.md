@@ -1,4 +1,6 @@
-shadowsocks-chromeapp
+# telescope
+
+telescope
 ===========
 
 This is Chrome App version of shadowsocks.
