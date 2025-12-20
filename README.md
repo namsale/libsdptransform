@@ -1,4 +1,4 @@
-# JeremyCollinsDotNet
+# Hermes
 
 telescope
 ===========
